@@ -32,7 +32,7 @@ Copies of this site are unremarkable in form, but their function is anything you
 
 Your domain name will relate to your GitHub username and publication project name. You can assign your own domain to it any way you want, but you will have to buy that for yourself and tell GitHub pages.
 
-Configure Cloudflare's free individual service for the URL you use and let it run your DNS. A GitHub Pages domain should disable the Proxied connection type for the DNS record. This is a well-documented path for GitHub Pages users.
+Configure Cloudflare's free individual service for the URL you use and let it run your DNS. Prior to turning on Edge caching, a GitHub Pages domain should disable the Proxied connection type for the DNS record. This is a well-documented path for GitHub Pages users. The GitHub Pages service should be set to always use HTTPS, but this setting cannot be enabled properly if Edge caching was already enabled. Save Edge caching features until the site looks and operates correctly on the direct Pages access. When Edge caching is working, GitHub Pages' caching headers will be frozen by the Cloudflare copy, and a more authoritative CF-type caching header will be present.
 
 ## The Pieces
 
